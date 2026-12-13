@@ -29,7 +29,10 @@ int main(){
     }
     for (int i = 0;i < 5;i++){
         if (arr_sum[i] == max_sum){
-            printf("%d ", i);
+            printf("%d", i);
+            if (i < 4){
+                printf(" ");
+            }
         }
     }
 
