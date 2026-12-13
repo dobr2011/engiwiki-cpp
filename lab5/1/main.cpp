@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-    
+    bool sum_check = false;
     int arr_sum[5];
     int arr[5][5];
     for (int i = 0;i < 5;i++)
@@ -19,10 +19,12 @@ int main(){
 
         }
         arr_sum[i] = sum;
-        if (sum > max_sum) {
+        
+        if (!sum_check || sum > max_sum) {
             
             max_sum = sum;
         }
+        sum_check = true;
 
     }
     for (int i = 0;i < 5;i++){
