@@ -34,7 +34,7 @@ int main(){
                 printf(" ");
             }
             printf("%d", i);
-            first = false
+            first = false;
         }
     }
 
