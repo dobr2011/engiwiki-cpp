@@ -27,12 +27,14 @@ int main(){
         sum_check = true;
 
     }
+    bool first = true;
     for (int i = 0;i < 5;i++){
         if (arr_sum[i] == max_sum){
-            printf("%d", i);
-            if (i < 4){
+            if (!first){
                 printf(" ");
             }
+            printf("%d", i);
+            first = false
         }
     }
 
